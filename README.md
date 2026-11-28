@@ -10,9 +10,9 @@
 - **Open data.** The full list is published as [JSON](generated/deals.json) and [CSV](generated/deals.csv) with category, discount, code and end-date fields.
 - **Year-round seasons are coming.** Black Friday and Cyber Monday are live now; Christmas, Diwali, Prime Day and lifetime deals are coming.
 
-**823 verified deals across 15 categories** — software, AI, hosting, courses, gadgets, home, fashion, gaming, travel and streaming, from stores in the US, India and worldwide. No affiliate links, no tracking parameters, no paid placements.
+**824 verified deals across 15 categories** — software, AI, hosting, courses, gadgets, home, fashion, gaming, travel and streaming, from stores in the US, India and worldwide. No affiliate links, no tracking parameters, no paid placements.
 
-[![Validate](https://github.com/nick-choudhary/dealsdrop/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml) ![Deals](https://img.shields.io/badge/deals-823-black) ![Last verified](https://img.shields.io/badge/last_verified-2026--11--28-informational) ![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success) ![License](https://img.shields.io/badge/data-CC0--1.0-lightgrey)
+[![Validate](https://github.com/nick-choudhary/dealsdrop/actions/workflows/validate.yml/badge.svg)](.github/workflows/validate.yml) ![Deals](https://img.shields.io/badge/deals-824-black) ![Last verified](https://img.shields.io/badge/last_verified-2026--11--28-informational) ![Affiliate links](https://img.shields.io/badge/affiliate_links-0-success) ![License](https://img.shields.io/badge/data-CC0--1.0-lightgrey)
 
 > Black Friday is **Fri Nov 27, 2026** · Cyber Monday is **Mon Nov 30, 2026**. Every row links to the official vendor page. Prices change fast; check the final price at checkout.
 >
@@ -28,7 +28,7 @@
 | 🧱 [Website Builders, Templates & WordPress](#website-builders-templates-wordpress) | 31 |
 | 🎨 [Design, Photo, Video & Audio](#design-photo-video-audio) | 94 |
 | ⚡ [Productivity & Utilities](#productivity-utilities) | 203 |
-| 📈 [Marketing, Sales & SEO](#marketing-sales-seo) | 88 |
+| 📈 [Marketing, Sales & SEO](#marketing-sales-seo) | 89 |
 | 🔒 [VPN, Security & Privacy](#vpn-security-privacy) | 24 |
 | 📚 [Courses & Learning](#courses-learning) | 19 |
 | 💻 [Tech, Gadgets, Laptops, Phones & Audio](#tech-gadgets-laptops-phones-audio) | 34 |
@@ -626,7 +626,7 @@
 
 ## Marketing, Sales & SEO
 
-88 deals · sorted A–Z · [back to top](#contents)
+89 deals · sorted A–Z · [back to top](#contents)
 
 | Deal | What you get | Code | Ends |
 |---|---|---|---|
@@ -692,6 +692,7 @@
 | [Quotion](https://quotion.co/) | 30% off Quotion on monthly plans with code BLACKFRIDAY2026. | `BLACKFRIDAY2026` | — |
 | [Rank Math PRO](https://rankmath.com/offer/) | 60% off Rank Math PRO, until Nov 28. | — | Nov 28 |
 | [Rapid Indexer](https://rapid-indexer.com/) | 20% off Rapid Indexer, until Nov 27. | — | Nov 27 |
+| [refer.is](https://refer.is/pricing) | 30% off all plans with code BF2026, Nov 27 - Dec 1, 2026. | `BF2026` | Dec 1 |
 | [RenewRoster](https://renewroster.com/pricing) | 50% off RenewRoster on annual plans, until Dec 4. | — | Dec 4 |
 | [RightBlogger](https://rightblogger.com/pricing?offer=bf2026) | 50% off every annual plan, kept on renewal: Solo $294/yr (was $588), Pro $414/yr (was $828). | — | Dec 1 |
 | [SaaS Toolkit](https://saastoolkit.ai/) | 83% off SaaS Toolkit for the first year. | — | — |
