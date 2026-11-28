@@ -1211,6 +1211,28 @@
     affiliated: false
   status: active
 
+- id: refer-is-black-friday
+  name: refer.is
+  vendor: refer.is
+  vendor_domain: refer.is
+  category: business-marketing
+  deal_description: 30% off all plans with code BF2026, Nov 27 - Dec 1, 2026.
+  discount:
+    type: percent
+    value: 30
+    up_to: false
+  coupon_code: BF2026
+  url: https://refer.is/pricing
+  start_date: '2026-11-27'
+  end_date: '2026-12-01'
+  verified_on: '2026-11-28'
+  added_by: janlavicka
+  affiliate: false
+  disclosure:
+    affiliated: true
+    relationship: Maker of refer.is
+  status: active
+
 - id: renewroster
   name: RenewRoster
   vendor: RenewRoster
