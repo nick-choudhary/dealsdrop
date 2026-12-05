@@ -54,8 +54,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: chemicloud
   name: ChemiCloud
   vendor: ChemiCloud
@@ -131,8 +131,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dedirock
   name: DediRock
   vendor: DediRock
@@ -169,8 +169,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: esn-hosting
   name: ESN Hosting
   vendor: ESN Hosting
@@ -207,8 +207,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: flywp
   name: FlyWP
   vendor: FlyWP
@@ -321,8 +321,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: instawp
   name: InstaWP
   vendor: InstaWP
@@ -340,8 +340,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kinsta
   name: Kinsta
   vendor: Kinsta
@@ -359,8 +359,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: namecheap
   name: Namecheap
   vendor: Namecheap
@@ -379,8 +379,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: one-com
   name: one.com
   vendor: one.com
@@ -417,8 +417,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ovhcloud
   name: OVHcloud
   vendor: OVHcloud
@@ -493,8 +493,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: stablehost
   name: StableHost
   vendor: StableHost
@@ -570,8 +570,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: wpmu-dev
   name: WPMU DEV
   vendor: WPMU DEV

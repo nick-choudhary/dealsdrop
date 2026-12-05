@@ -74,8 +74,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: charles-keith-india-black-friday
   name: Charles & Keith India Black Friday
   vendor: Charles & Keith
@@ -171,8 +171,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: gap-black-friday
   name: Gap Black Friday
   vendor: Gap
@@ -381,8 +381,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: marks-spencer-india-black-friday
   name: Marks & Spencer India Black Friday
   vendor: Marks & Spencer
@@ -419,8 +419,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: myntra-black-friday-sale
   name: Myntra Black Friday Sale
   vendor: Myntra
@@ -574,8 +574,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sephora-india-black-friday
   name: Sephora India Black Friday
   vendor: Sephora
@@ -632,8 +632,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: spanx-black-friday
   name: Spanx Black Friday
   vendor: Spanx
@@ -690,8 +690,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: swarovski-india-black-friday
   name: Swarovski India Black Friday
   vendor: Swarovski
@@ -728,8 +728,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: thisa-black-friday
   name: Thisa Black Friday
   vendor: Thisa

@@ -16,8 +16,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: app-store-screenshot-studio
   name: App Store Screenshot Studio
   vendor: App Store Screenshot Studio
@@ -35,8 +35,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: artnap-pro
   name: Artnap Pro
   vendor: Artnap Pro
@@ -54,8 +54,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: atmos
   name: Atmos
   vendor: Atmos
@@ -74,8 +74,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: audiorecorder-app
   name: AudioRecorder.app
   vendor: AudioRecorder.app
@@ -93,8 +93,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: babapic
   name: BabaPic
   vendor: BabaPic
@@ -151,8 +151,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: bindrik
   name: Bindrik
   vendor: Bindrik
@@ -190,8 +190,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cap
   name: Cap
   vendor: Cap
@@ -210,8 +210,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: capcut-pro-desktop
   name: CapCut Pro (desktop)
   vendor: CapCut Pro (desktop)
@@ -249,8 +249,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: crisp-video-enhancer
   name: Crisp video enhancer
   vendor: Crisp video enhancer
@@ -268,8 +268,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cutfac
   name: Cutfac
   vendor: Cutfac
@@ -327,8 +327,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: downie-4
   name: Downie 4
   vendor: Downie 4
@@ -423,8 +423,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fiximage
   name: FixImage
   vendor: FixImage
@@ -442,8 +442,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fl-studio
   name: FL Studio
   vendor: FL Studio
@@ -501,8 +501,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: gifbarn
   name: GIFBarn
   vendor: GIFBarn
@@ -520,8 +520,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: hdri-hub
   name: HDRI Hub
   vendor: HDRI Hub
@@ -540,8 +540,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: imgvid
   name: ImgVid
   vendor: ImgVid
@@ -559,8 +559,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: inreels
   name: inReels
   vendor: inReels
@@ -579,8 +579,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kensa
   name: Kensa
   vendor: Kensa
@@ -618,8 +618,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: knitting-chart
   name: Knitting Chart
   vendor: Knitting Chart
@@ -637,8 +637,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: krumzi
   name: Krumzi
   vendor: Krumzi
@@ -656,8 +656,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: linger
   name: Linger
   vendor: Linger
@@ -675,8 +675,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: liniqo
   name: Liniqo
   vendor: Liniqo
@@ -694,8 +694,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: lottiego
   name: LottieGo
   vendor: LottieGo
@@ -732,8 +732,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: lumi-re
   name: Lumière
   vendor: Lumière
@@ -752,8 +752,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: macdraft-pro
   name: MacDraft Pro
   vendor: MacDraft Pro
@@ -790,8 +790,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: mingcute
   name: MingCute
   vendor: MingCute
@@ -829,8 +829,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: motionflare
   name: Motionflare
   vendor: Motionflare
@@ -848,8 +848,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: motionshine
   name: MotionShine
   vendor: MotionShine
@@ -926,8 +926,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: on1-photo-raw-2027
   name: ON1 Photo RAW 2027
   vendor: ON1 Photo RAW 2027
@@ -945,8 +945,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: oraclip
   name: Oraclip
   vendor: Oraclip
@@ -983,8 +983,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: phoaly
   name: Phoaly
   vendor: Phoaly
@@ -1023,8 +1023,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pimosa
   name: Pimosa
   vendor: Pimosa
@@ -1043,8 +1043,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: podwise
   name: Podwise
   vendor: Podwise
@@ -1083,8 +1083,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: productshot-ai
   name: ProductShot AI
   vendor: ProductShot AI
@@ -1161,8 +1161,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: reason-studios
   name: Reason Studios
   vendor: Reason Studios
@@ -1199,8 +1199,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: removevideobg
   name: RemoveVideoBG
   vendor: RemoveVideoBG
@@ -1238,8 +1238,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: renderpixels
   name: RenderPixels
   vendor: RenderPixels
@@ -1258,8 +1258,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: revelraw
   name: RevelRaw
   vendor: RevelRaw
@@ -1277,8 +1277,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: rindraw
   name: Rindraw
   vendor: Rindraw
@@ -1316,8 +1316,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: screensage-pro
   name: ScreenSage Pro
   vendor: ScreenSage Pro
@@ -1356,8 +1356,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: screenverb
   name: ScreenVerb
   vendor: ScreenVerb
@@ -1455,8 +1455,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: smooth-recorder
   name: Smooth Recorder
   vendor: Smooth Recorder
@@ -1494,8 +1494,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: smoothcut
   name: SmoothCut
   vendor: SmoothCut
@@ -1514,8 +1514,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: snapdub
   name: SnapDub
   vendor: SnapDub
@@ -1534,8 +1534,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: squash-3
   name: Squash 3
   vendor: Squash 3
@@ -1591,8 +1591,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tagshop-ai
   name: Tagshop.ai
   vendor: Tagshop.ai
@@ -1630,8 +1630,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: the-cross-stitch-pattern-maker
   name: The Cross Stitch Pattern Maker
   vendor: The Cross Stitch Pattern Maker
@@ -1649,8 +1649,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: threedee-nova
   name: ThreeDee Nova
   vendor: ThreeDee Nova
@@ -1669,8 +1669,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tnc-flipbook
   name: TNC FlipBook
   vendor: TNC FlipBook
@@ -1727,8 +1727,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: veed
   name: VEED
   vendor: VEED
@@ -1747,8 +1747,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: videoupscaler
   name: VideoUpscaler
   vendor: VideoUpscaler
@@ -1785,8 +1785,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: wavedance
   name: Wavedance
   vendor: Wavedance
@@ -1805,8 +1805,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: yix
   name: YIX
   vendor: YIX
@@ -1824,4 +1824,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

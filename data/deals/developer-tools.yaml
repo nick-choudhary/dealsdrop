@@ -16,8 +16,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: 1bench
   name: 1bench
   vendor: 1bench
@@ -56,8 +56,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: akev
   name: Akev
   vendor: Akev
@@ -96,8 +96,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: apxy-pro-black-friday
   name: APXY
   vendor: APXY
@@ -139,8 +139,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: babelize
   name: Babelize
   vendor: Babelize
@@ -159,8 +159,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: barcodecraft
   name: BarcodeCraft
   vendor: BarcodeCraft
@@ -178,8 +178,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: bordfeed-black-friday
   name: Bordfeed
   vendor: Bordfeed
@@ -200,8 +200,8 @@
   disclosure:
     affiliated: true
     relationship: Maker of Bordfeed
-  status: active
 
+  status: expired
 - id: bucketmate
   name: BucketMate
   vendor: BucketMate
@@ -263,8 +263,8 @@
   disclosure:
     affiliated: true
     relationship: Submitted on behalf of Context.dev
-  status: active
 
+  status: expired
 - id: ctrlops
   name: CtrlOps
   vendor: CtrlOps
@@ -283,8 +283,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cue
   name: Cue
   vendor: Cue
@@ -303,8 +303,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: data-peek-pro
   name: data-peek Pro
   vendor: data-peek Pro
@@ -323,8 +323,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: device-mcp
   name: Device MCP
   vendor: Device MCP
@@ -363,8 +363,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: devkito
   name: Devkito
   vendor: Devkito
@@ -383,8 +383,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: devworkspace-pro
   name: DevWorkspace Pro
   vendor: DevWorkspace Pro
@@ -422,8 +422,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: digital-photo-frame
   name: Digital Photo Frame
   vendor: Digital Photo Frame
@@ -441,8 +441,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dochost
   name: dochost
   vendor: dochost
@@ -481,8 +481,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dynotable
   name: DynoTable
   vendor: DynoTable
@@ -521,8 +521,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: getyoutubetranscript
   name: GetYouTubeTranscript
   vendor: GetYouTubeTranscript
@@ -580,8 +580,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: guard-by-offseq
   name: Guard by OffSeq
   vendor: Guard by OffSeq
@@ -599,8 +599,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: hackutilities
   name: HackUtilities
   vendor: HackUtilities
@@ -638,8 +638,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: jetbrains-ides
   name: JetBrains IDEs
   vendor: JetBrains
@@ -659,8 +659,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: juxtacode
   name: JuxtaCode
   vendor: JuxtaCode
@@ -679,8 +679,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: karve
   name: Karve
   vendor: Karve
@@ -717,8 +717,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kittytrace
   name: KittyTrace
   vendor: KittyTrace
@@ -737,8 +737,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kloudutils
   name: KloudUtils
   vendor: KloudUtils
@@ -856,8 +856,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: magic-dock
   name: Magic Dock
   vendor: Magic Dock
@@ -914,8 +914,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: mojoauth
   name: MojoAuth
   vendor: MojoAuth
@@ -954,8 +954,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: moordeck
   name: Moordeck
   vendor: Moordeck
@@ -974,8 +974,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: nextadmin
   name: NextAdmin
   vendor: NextAdmin
@@ -994,8 +994,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: notchnook-pro
   name: NotchNook Pro
   vendor: NotchNook Pro
@@ -1037,8 +1037,8 @@
   disclosure:
     affiliated: true
     relationship: Co-founder of OpenComputer
-  status: active
 
+  status: expired
 - id: piloterr
   name: Piloterr
   vendor: Piloterr
@@ -1057,8 +1057,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: polypane
   name: Polypane
   vendor: Polypane
@@ -1076,8 +1076,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: portdroid
   name: PortDroid
   vendor: PortDroid
@@ -1096,8 +1096,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: posh
   name: POSH
   vendor: POSH
@@ -1116,8 +1116,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pulsetic
   name: Pulsetic
   vendor: Pulsetic
@@ -1135,8 +1135,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: react-pdf-kit
   name: React PDF Kit
   vendor: React PDF Kit
@@ -1155,8 +1155,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: reviso
   name: Reviso
   vendor: Reviso
@@ -1175,8 +1175,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: saascaffold
   name: SaaScaffold
   vendor: SaaScaffold
@@ -1214,8 +1214,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: scanify
   name: Scanify
   vendor: Scanify
@@ -1253,8 +1253,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: screenpipe
   name: Screenpipe
   vendor: Screenpipe
@@ -1272,8 +1272,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: serpwrap
   name: SerpWrap
   vendor: SerpWrap
@@ -1292,8 +1292,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sidenotes
   name: SideNotes
   vendor: SideNotes
@@ -1330,8 +1330,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: socialapis
   name: SocialAPIs
   vendor: SocialAPIs
@@ -1350,8 +1350,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sqlpro-studio
   name: SQLPro Studio
   vendor: SQLPro Studio
@@ -1370,8 +1370,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ssh-workbench
   name: SSH Workbench
   vendor: SSH Workbench
@@ -1428,8 +1428,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: stratos
   name: Stratos
   vendor: Stratos
@@ -1448,8 +1448,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: supayatta
   name: Supayatta
   vendor: Supayatta
@@ -1487,8 +1487,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tableplus
   name: TablePlus
   vendor: TablePlus
@@ -1547,8 +1547,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: trueproxies
   name: TrueProxies
   vendor: TrueProxies
@@ -1585,8 +1585,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: vmpal
   name: VMPal
   vendor: VMPal
@@ -1643,8 +1643,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: zero-trace-ship-kit
   name: Zero-Trace Ship Kit
   vendor: Zero-Trace Ship Kit
@@ -1663,4 +1663,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

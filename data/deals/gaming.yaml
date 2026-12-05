@@ -35,8 +35,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: epic-games-store-black-friday-sale
   name: Epic Games Store Black Friday Sale
   vendor: Epic Games
@@ -55,8 +55,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fanatical-black-friday
   name: Fanatical Black Friday
   vendor: Fanatical
@@ -208,8 +208,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: nintendo-eshop-sale
   name: Nintendo eShop sale
   vendor: Nintendo
@@ -228,8 +228,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: nintendo-switch-2-mario-kart-world-bundle
   name: Nintendo Switch 2 + Mario Kart World bundle
   vendor: Nintendo
@@ -269,8 +269,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: playstation-store-black-friday
   name: PlayStation Store Black Friday
   vendor: PlayStation
@@ -288,8 +288,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: razer-cyber-weekend-deals
   name: Razer Cyber Weekend deals
   vendor: Razer
@@ -307,8 +307,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: secretlab-black-friday
   name: Secretlab Black Friday
   vendor: Secretlab
@@ -346,8 +346,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: turtle-beach-black-friday
   name: Turtle Beach Black Friday
   vendor: Turtle Beach
@@ -365,8 +365,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ubisoft-store-black-friday
   name: Ubisoft Store Black Friday
   vendor: Ubisoft
@@ -404,8 +404,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: xbox-design-lab-controllers
   name: Xbox Design Lab controllers
   vendor: Xbox
@@ -424,4 +424,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

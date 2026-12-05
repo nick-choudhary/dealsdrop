@@ -17,8 +17,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ai-fiesta
   name: AI Fiesta
   vendor: AI Fiesta
@@ -56,8 +56,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ai4meme
   name: AI4MEME
   vendor: AI4MEME
@@ -75,8 +75,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: aikeedo
   name: Aikeedo
   vendor: Aikeedo
@@ -94,8 +94,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: apiko
   name: Apiko
   vendor: Apiko
@@ -113,8 +113,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: aymo-ai
   name: Aymo AI
   vendor: Aymo AI
@@ -133,8 +133,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: bibigpt
   name: BibiGPT
   vendor: BibiGPT
@@ -153,8 +153,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: blip-ai-pro
   name: Blip AI Pro
   vendor: Blip AI Pro
@@ -192,8 +192,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: chartscout
   name: ChartScout
   vendor: ChartScout
@@ -212,8 +212,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: chatimg
   name: ChatImg
   vendor: ChatImg
@@ -231,8 +231,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: clarpex-ai
   name: Clarpex AI
   vendor: Clarpex AI
@@ -250,8 +250,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: claudekit
   name: ClaudeKit
   vendor: ClaudeKit
@@ -269,8 +269,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: clipugc
   name: ClipUGC
   vendor: ClipUGC
@@ -309,8 +309,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: creatune
   name: Creatune
   vendor: Creatune
@@ -328,8 +328,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: diagramly
   name: Diagramly
   vendor: Diagramly
@@ -348,8 +348,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dramaso
   name: DramaSo
   vendor: DramaSo
@@ -368,8 +368,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: duotyping
   name: DuoTyping
   vendor: DuoTyping
@@ -407,8 +407,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: enconvo
   name: Enconvo
   vendor: Enconvo
@@ -466,8 +466,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: gojiberry-ai
   name: Gojiberry.ai
   vendor: Gojiberry.ai
@@ -485,8 +485,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: gostudio-ai
   name: GoStudio.ai
   vendor: GoStudio.ai
@@ -505,8 +505,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: grammarly-pro
   name: Grammarly Pro
   vendor: Grammarly
@@ -543,8 +543,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: higgsfield
   name: Higgsfield
   vendor: Higgsfield
@@ -581,8 +581,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: invideo
   name: invideo
   vendor: invideo
@@ -619,8 +619,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: krisp
   name: Krisp
   vendor: Krisp
@@ -658,8 +658,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: let-s-trip
   name: Let's Trip
   vendor: Let's Trip
@@ -677,8 +677,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: llm-radar
   name: LLM Radar
   vendor: LLM Radar
@@ -697,8 +697,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: magic-automa-ai
   name: Magic Automa AI
   vendor: Magic Automa AI
@@ -717,8 +717,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: makeitsay
   name: MakeItSay
   vendor: MakeItSay
@@ -737,8 +737,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: makemidas
   name: MakeMidas
   vendor: MakeMidas
@@ -756,8 +756,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: memecub
   name: memecub
   vendor: memecub
@@ -775,8 +775,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: mindpal
   name: MindPal
   vendor: MindPal
@@ -814,8 +814,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: narration-box
   name: Narration Box
   vendor: Narration Box
@@ -833,8 +833,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: narva
   name: Narva
   vendor: Narva
@@ -853,8 +853,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: notebooklm-tools
   name: NotebookLM Tools
   vendor: NotebookLM Tools
@@ -873,8 +873,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: orchard
   name: Orchard
   vendor: Orchard
@@ -971,8 +971,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: prowritingaid
   name: ProWritingAid
   vendor: ProWritingAid
@@ -990,8 +990,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: quso-ai
   name: quso.ai
   vendor: quso.ai
@@ -1009,8 +1009,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: radiantly
   name: Radiantly
   vendor: Radiantly
@@ -1048,8 +1048,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: refine
   name: Refine
   vendor: Refine
@@ -1087,8 +1087,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: rewritebar
   name: RewriteBar
   vendor: RewriteBar
@@ -1107,8 +1107,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: right-suite
   name: Right Suite
   vendor: Right Suite
@@ -1183,8 +1183,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: scribetoany
   name: ScribeToAny
   vendor: ScribeToAny
@@ -1203,8 +1203,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: seedance-ai-video-generator
   name: Seedance AI Video Generator
   vendor: Seedance AI Video Generator
@@ -1241,8 +1241,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: slashspace
   name: Slashspace
   vendor: Slashspace
@@ -1281,8 +1281,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: synthesia
   name: Synthesia
   vendor: Synthesia
@@ -1339,8 +1339,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: translatemanga
   name: TranslateManga
   vendor: TranslateManga
@@ -1358,8 +1358,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: typeboost
   name: TypeBoost
   vendor: TypeBoost
@@ -1378,8 +1378,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: typingmind
   name: TypingMind
   vendor: TypingMind
@@ -1398,8 +1398,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: unlimitedai
   name: UnlimitedAI
   vendor: UnlimitedAI
@@ -1456,8 +1456,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: voibe
   name: Voibe
   vendor: Voibe
@@ -1516,8 +1516,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: wovo
   name: Wovo
   vendor: Wovo
@@ -1555,4 +1555,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

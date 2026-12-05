@@ -16,8 +16,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: codedvisuals
   name: CodedVisuals
   vendor: CodedVisuals
@@ -74,8 +74,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: elementor
   name: Elementor
   vendor: Elementor
@@ -93,8 +93,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: gutslider-pro
   name: GutSlider Pro
   vendor: GutSlider Pro
@@ -132,8 +132,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: mksaas
   name: MkSaaS
   vendor: MkSaaS
@@ -151,8 +151,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: nateui
   name: NateUI
   vendor: NateUI
@@ -171,8 +171,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: own-page
   name: own.page
   vendor: own.page
@@ -250,8 +250,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: shadcnstore
   name: ShadcnStore
   vendor: ShadcnStore
@@ -269,8 +269,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: shashank-thigale-framer-templates
   name: Shashank Thigale Framer Templates
   vendor: Shashank Thigale Framer Templates
@@ -289,8 +289,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: shipahead
   name: ShipAhead
   vendor: ShipAhead
@@ -346,8 +346,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: slides-by-designmodo
   name: Slides by Designmodo
   vendor: Slides by Designmodo
@@ -386,8 +386,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sportyblocks
   name: SportyBlocks
   vendor: SportyBlocks
@@ -406,8 +406,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: systeme-io
   name: Systeme.io
   vendor: Systeme.io
@@ -445,8 +445,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tanstarter
   name: TanStarter
   vendor: TanStarter
@@ -484,8 +484,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: thunkable
   name: Thunkable
   vendor: Thunkable
@@ -562,8 +562,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: wp-user-frontend-pro
   name: WP User Frontend Pro
   vendor: WP User Frontend Pro

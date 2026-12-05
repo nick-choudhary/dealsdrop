@@ -96,8 +96,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: prime-video-channels-black-friday
   name: Prime Video Channels Black Friday
   vendor: Amazon
@@ -134,4 +134,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

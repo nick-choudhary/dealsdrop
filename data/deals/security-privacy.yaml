@@ -16,8 +16,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: adblock-premium
   name: AdBlock Premium
   vendor: AdBlock Premium
@@ -35,8 +35,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: adguard
   name: AdGuard
   vendor: AdGuard
@@ -54,8 +54,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: adguard-dns
   name: AdGuard DNS
   vendor: AdGuard DNS
@@ -73,8 +73,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: adguard-vpn
   name: AdGuard VPN
   vendor: AdGuard VPN
@@ -93,8 +93,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: anon-li
   name: anon.li
   vendor: anon.li
@@ -170,8 +170,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: leave-me-alone
   name: Leave Me Alone
   vendor: Leave Me Alone
@@ -248,8 +248,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: offseq-breach
   name: OffSeq Breach
   vendor: OffSeq Breach
@@ -268,8 +268,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: private-internet-access
   name: Private Internet Access
   vendor: Private Internet Access
@@ -460,4 +460,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

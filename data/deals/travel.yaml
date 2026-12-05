@@ -36,8 +36,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: autocamp-black-friday
   name: AutoCamp Black Friday
   vendor: AutoCamp
@@ -56,8 +56,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: away-luggage-black-friday
   name: Away luggage Black Friday
   vendor: Away
@@ -75,8 +75,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: booking-com-black-friday
   name: Booking.com Black Friday
   vendor: Booking.com
@@ -94,8 +94,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cleartrip-black-friday-axis-bank
   name: Cleartrip Black Friday Axis Bank
   vendor: Cleartrip
@@ -114,8 +114,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cleartrip-black-friday-flight-sale
   name: Cleartrip Black Friday flight sale
   vendor: Cleartrip
@@ -154,8 +154,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: exodus-black-friday
   name: Exodus Black Friday
   vendor: Exodus Adventure Travels
@@ -173,8 +173,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fairmont-black-friday
   name: Fairmont Black Friday
   vendor: Fairmont
@@ -192,8 +192,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: g-adventures-black-friday
   name: G Adventures Black Friday
   vendor: G Adventures
@@ -249,8 +249,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: intrepid-travel-black-friday
   name: Intrepid Travel Black Friday
   vendor: Intrepid Travel
@@ -268,8 +268,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: july-luggage-black-friday
   name: July luggage Black Friday
   vendor: July
@@ -287,8 +287,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: mokobara-black-friday-sale
   name: Mokobara Black Friday Sale
   vendor: Mokobara
@@ -345,8 +345,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: norwegian-cruise-line-black-friday
   name: Norwegian Cruise Line Black Friday
   vendor: Norwegian Cruise Line
@@ -383,8 +383,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: outbound-hotels-black-friday
   name: Outbound Hotels Black Friday
   vendor: Outbound Hotels
@@ -441,8 +441,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: plane-deals-annual-black-friday
   name: plane.deals annual plans
   vendor: PLANE.DEALS
@@ -466,8 +466,8 @@
   disclosure:
     affiliated: true
     relationship: Founder of PLANE.DEALS
-  status: active
 
+  status: expired
 - id: plane-deals-monthly-black-friday
   name: plane.deals monthly plans
   vendor: PLANE.DEALS
@@ -491,8 +491,8 @@
   disclosure:
     affiliated: true
     relationship: Founder of PLANE.DEALS
-  status: active
 
+  status: expired
 - id: quark-expeditions-black-friday
   name: Quark Expeditions Black Friday
   vendor: Quark Expeditions
@@ -510,8 +510,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: regent-seven-seas-black-friday
   name: Regent Seven Seas Black Friday
   vendor: Regent Seven Seas
@@ -529,8 +529,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: royal-caribbean-black-friday
   name: Royal Caribbean Black Friday
   vendor: Royal Caribbean
@@ -586,8 +586,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: thule-black-friday
   name: Thule Black Friday
   vendor: Thule
@@ -605,8 +605,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tripsy-pro
   name: Tripsy Pro
   vendor: Tripsy Pro
@@ -643,8 +643,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: uniworld-black-friday
   name: Uniworld Black Friday
   vendor: Uniworld
@@ -700,8 +700,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: yotel-black-friday
   name: Yotel Black Friday
   vendor: Yotel

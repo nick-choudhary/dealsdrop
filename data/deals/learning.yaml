@@ -17,8 +17,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: android-app-hacking-mastery
   name: Android App Hacking Mastery
   vendor: Android App Hacking Mastery
@@ -37,8 +37,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: certificates-dev
   name: Certificates.dev
   vendor: Certificates.dev
@@ -56,8 +56,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: corporate-finance-institute
   name: Corporate Finance Institute
   vendor: CFI
@@ -75,8 +75,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: datacamp-premium
   name: DataCamp Premium
   vendor: DataCamp
@@ -97,8 +97,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: erla
   name: Erla
   vendor: Erla
@@ -117,8 +117,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fretshed
   name: FretShed
   vendor: FretShed
@@ -137,8 +137,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: genai-security-lab
   name: GenAI Security Lab
   vendor: GenAI Security Lab
@@ -178,8 +178,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: laracasts
   name: Laracasts
   vendor: Laracasts
@@ -238,8 +238,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pluralsight-individual-plans
   name: Pluralsight individual plans
   vendor: Pluralsight
@@ -353,8 +353,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: zero-to-mastery-membership
   name: Zero To Mastery membership
   vendor: Zero To Mastery
@@ -376,4 +376,5 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
+
+  status: expired

@@ -35,8 +35,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: aldente-pro
   name: AlDente Pro
   vendor: AlDente Pro
@@ -54,8 +54,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: antshot
   name: AntShot
   vendor: AntShot
@@ -74,8 +74,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: appgrid
   name: AppGrid
   vendor: AppGrid
@@ -93,8 +93,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: aquena
   name: Aquena
   vendor: Aquena
@@ -113,8 +113,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ascope
   name: Ascope
   vendor: Ascope
@@ -132,8 +132,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: assignee
   name: Assignee
   vendor: Assignee
@@ -152,8 +152,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: aurio
   name: Aurio
   vendor: Aurio
@@ -192,8 +192,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: beaming
   name: Beaming
   vendor: Beaming
@@ -232,8 +232,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: betterstage
   name: BetterStage
   vendor: BetterStage
@@ -252,8 +252,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: bettertouchtool
   name: BetterTouchTool
   vendor: BetterTouchTool
@@ -271,8 +271,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: blit
   name: Blit
   vendor: Blit
@@ -291,8 +291,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: bsaver
   name: bSaver
   vendor: bSaver
@@ -311,8 +311,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: buhocleaner
   name: BuhoCleaner
   vendor: BuhoCleaner
@@ -369,8 +369,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cardpointers
   name: CardPointers
   vendor: CardPointers
@@ -388,8 +388,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cashculator
   name: Cashculator
   vendor: Cashculator
@@ -407,8 +407,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: chanty
   name: Chanty
   vendor: Chanty
@@ -426,8 +426,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: checkcraft
   name: CheckCraft
   vendor: CheckCraft
@@ -445,8 +445,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: checkout-page
   name: Checkout Page
   vendor: Checkout Page
@@ -464,8 +464,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: chirpy
   name: Chirpy
   vendor: Chirpy
@@ -523,8 +523,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: clappia
   name: Clappia
   vendor: Clappia
@@ -601,8 +601,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: clipboard-manager-pro
   name: Clipboard Manager Pro
   vendor: Clipboard Manager Pro
@@ -660,8 +660,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cooldock
   name: CoolDock
   vendor: CoolDock
@@ -700,8 +700,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: copypasta
   name: CopyPasta
   vendor: CopyPasta
@@ -740,8 +740,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cozy
   name: Cozy
   vendor: Cozy
@@ -800,8 +800,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cvder
   name: CVder
   vendor: CVder
@@ -820,8 +820,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: daily-time-tracking
   name: Daily Time Tracking
   vendor: Daily Time Tracking
@@ -840,8 +840,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dailyremote
   name: DailyRemote
   vendor: DailyRemote
@@ -860,8 +860,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: datacheck
   name: DataCheck
   vendor: DataCheck
@@ -937,8 +937,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: deletti
   name: Deletti
   vendor: Deletti
@@ -997,8 +997,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dictionaries
   name: Dictionaries
   vendor: Dictionaries
@@ -1075,8 +1075,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: doubles
   name: Doubles
   vendor: Doubles
@@ -1095,8 +1095,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dropdmg
   name: DropDMG
   vendor: DropDMG
@@ -1115,8 +1115,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: dropshare
   name: Dropshare
   vendor: Dropshare
@@ -1174,8 +1174,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: email-me
   name: Email Me
   vendor: Email Me
@@ -1193,8 +1193,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: extrabar
   name: ExtraBar
   vendor: ExtraBar
@@ -1253,8 +1253,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fileminutes
   name: FileMinutes
   vendor: FileMinutes
@@ -1272,8 +1272,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fileoctopus
   name: FileOctopus
   vendor: FileOctopus
@@ -1332,8 +1332,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: flowspeak
   name: FlowSpeak
   vendor: FlowSpeak
@@ -1351,8 +1351,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: folder-preview-pro
   name: Folder Preview Pro
   vendor: Folder Preview Pro
@@ -1410,8 +1410,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: fresh-notch
   name: Fresh Notch
   vendor: Fresh Notch
@@ -1449,8 +1449,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: glifa
   name: Glifa
   vendor: Glifa
@@ -1468,8 +1468,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: gorby-text-analyzer
   name: Gorby - Text Analyzer
   vendor: Gorby - Text Analyzer
@@ -1548,8 +1548,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: horcrux-email-backup
   name: Horcrux Email Backup
   vendor: Horcrux Email Backup
@@ -1568,8 +1568,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: icedrive
   name: Icedrive
   vendor: Icedrive
@@ -1606,8 +1606,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: infinidesk
   name: InfiniDesk
   vendor: InfiniDesk
@@ -1665,8 +1665,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: iruka
   name: Iruka
   vendor: Iruka
@@ -1685,8 +1685,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: itemlist
   name: Itemlist
   vendor: Itemlist
@@ -1704,8 +1704,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: jotform
   name: Jotform
   vendor: Jotform
@@ -1723,8 +1723,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: katami
   name: Katami
   vendor: Katami
@@ -1762,8 +1762,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kerlig
   name: Kerlig
   vendor: Kerlig
@@ -1840,8 +1840,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kilobat-pro
   name: Kilobat Pro
   vendor: Kilobat Pro
@@ -1860,8 +1860,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kipzy
   name: Kipzy
   vendor: Kipzy
@@ -1879,8 +1879,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: koofr
   name: Koofr
   vendor: Koofr
@@ -1899,8 +1899,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ktool
   name: KTool
   vendor: KTool
@@ -1918,8 +1918,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: linkship
   name: LinkShip
   vendor: LinkShip
@@ -1997,8 +1997,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: macvisor
   name: MacVisor
   vendor: MacVisor
@@ -2017,8 +2017,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: meetingdebrief
   name: MeetingDebrief
   vendor: MeetingDebrief
@@ -2096,8 +2096,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: moduspad
   name: ModusPad
   vendor: ModusPad
@@ -2135,8 +2135,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: mouseup
   name: MouseUp
   vendor: MouseUp
@@ -2215,8 +2215,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: notchet
   name: Notchet
   vendor: Notchet
@@ -2235,8 +2235,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: notebooks
   name: Notebooks
   vendor: Notebooks
@@ -2254,8 +2254,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: okaytab
   name: OkayTab
   vendor: OkayTab
@@ -2293,8 +2293,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: orbysystems
   name: OrbySystems
   vendor: OrbySystems
@@ -2313,8 +2313,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: our-family-album
   name: Our Family Album
   vendor: Our Family Album
@@ -2332,8 +2332,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: outlier
   name: Outlier
   vendor: Outlier
@@ -2351,8 +2351,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: palmscreen
   name: palmscreen
   vendor: palmscreen
@@ -2371,8 +2371,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pangalin-space-manager
   name: Pangalin Space Manager
   vendor: Pangalin Space Manager
@@ -2391,8 +2391,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: paperform
   name: Paperform
   vendor: Paperform
@@ -2411,8 +2411,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: paperkeep
   name: Paperkeep
   vendor: Paperkeep
@@ -2431,8 +2431,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: paperlight
   name: Paperlight
   vendor: Paperlight
@@ -2451,8 +2451,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: paperman
   name: Paperman
   vendor: Paperman
@@ -2470,8 +2470,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: parallels-desktop
   name: Parallels Desktop
   vendor: Parallels Desktop
@@ -2509,8 +2509,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pastenotch-black-friday
   name: PasteNotch
   vendor: PasteNotch
@@ -2534,8 +2534,8 @@
   disclosure:
     affiliated: true
     relationship: Member of the PasteNotch team
-  status: active
 
+  status: expired
 - id: peakhour
   name: PeakHour
   vendor: PeakHour
@@ -2572,8 +2572,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: perch
   name: Perch
   vendor: Perch
@@ -2592,8 +2592,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: photo-booth-app
   name: Photo Booth App
   vendor: Photo Booth App
@@ -2611,8 +2611,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pie-menu
   name: Pie Menu
   vendor: Pie Menu
@@ -2631,8 +2631,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ping
   name: Ping
   vendor: Ping
@@ -2651,8 +2651,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: pixelvault
   name: PixelVault
   vendor: PixelVault
@@ -2710,8 +2710,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: qrgenie
   name: QRGenie
   vendor: QRGenie
@@ -2729,8 +2729,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: quickbooks-online
   name: QuickBooks Online
   vendor: QuickBooks Online
@@ -2748,8 +2748,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: radar
   name: Radar
   vendor: Radar
@@ -2788,8 +2788,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: roads-audio-plus
   name: Roads Audio Plus
   vendor: Roads Audio Plus
@@ -2807,8 +2807,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: screen-fasting
   name: Screen Fasting
   vendor: Screen Fasting
@@ -2827,8 +2827,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: scrubs
   name: Scrubs
   vendor: Scrubs
@@ -2866,8 +2866,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sessionwatcher
   name: SessionWatcher
   vendor: SessionWatcher
@@ -3001,8 +3001,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sightline
   name: Sightline
   vendor: Sightline
@@ -3081,8 +3081,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: spacewise-2-0
   name: SpaceWise 2.0
   vendor: SpaceWise 2.0
@@ -3120,8 +3120,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sponge
   name: Sponge
   vendor: Sponge
@@ -3140,8 +3140,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: standard-notes
   name: Standard Notes
   vendor: Standard Notes
@@ -3178,8 +3178,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: submanager
   name: SubManager
   vendor: SubManager
@@ -3197,8 +3197,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: subsday
   name: SubsDay
   vendor: SubsDay
@@ -3216,8 +3216,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: supasidebar
   name: SupaSidebar
   vendor: SupaSidebar
@@ -3256,8 +3256,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tabhive
   name: Tabhive
   vendor: Tabhive
@@ -3316,8 +3316,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: theoryscore
   name: TheoryScore
   vendor: TheoryScore
@@ -3335,8 +3335,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: things-3
   name: Things 3
   vendor: Things 3
@@ -3354,8 +3354,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: thumbwise
   name: Thumbwise
   vendor: Thumbwise
@@ -3374,8 +3374,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tidix
   name: Tidix
   vendor: Tidix
@@ -3432,8 +3432,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: todowing
   name: Todowing
   vendor: Todowing
@@ -3452,8 +3452,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tower
   name: Tower
   vendor: Tower
@@ -3490,8 +3490,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: transcrybe
   name: Transcrybe
   vendor: Transcrybe
@@ -3548,8 +3548,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: upto
   name: Upto
   vendor: Upto
@@ -3607,8 +3607,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: vitals-for-mac
   name: Vitals for Mac
   vendor: Vitals for Mac
@@ -3685,8 +3685,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: welten
   name: Welten
   vendor: Welten
@@ -3704,8 +3704,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: whatpulse
   name: WhatPulse
   vendor: WhatPulse
@@ -3764,8 +3764,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: wishbar
   name: Wishbar
   vendor: Wishbar
@@ -3802,8 +3802,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: worksnaply
   name: WorkSnaply
   vendor: WorkSnaply
@@ -3861,8 +3861,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: y-pod
   name: Y-Pod
   vendor: Y-Pod
@@ -3919,8 +3919,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: zipic
   name: Zipic
   vendor: Zipic
