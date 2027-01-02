@@ -73,8 +73,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: cb2-black-friday
   name: CB2 Black Friday
   vendor: CB2
@@ -209,8 +209,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ikea-us-black-friday
   name: IKEA US Black Friday
   vendor: IKEA
@@ -266,8 +266,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: kitchenaid-black-friday
   name: KitchenAid Black Friday
   vendor: KitchenAid
@@ -307,8 +307,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: made-in-black-friday
   name: Made In Black Friday
   vendor: Made In
@@ -383,8 +383,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: parachute-black-friday
   name: Parachute Black Friday
   vendor: Parachute
@@ -402,8 +402,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: roborock-black-friday
   name: Roborock Black Friday
   vendor: Roborock
@@ -478,8 +478,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: sundays-black-friday
   name: Sundays Black Friday
   vendor: Sundays
@@ -497,8 +497,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tempur-pedic-black-friday
   name: Tempur-Pedic Black Friday
   vendor: Tempur Sealy

@@ -19,8 +19,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: amazon-in-black-friday-sale
   name: Amazon.in Black Friday Sale
   vendor: Amazon India
@@ -59,8 +59,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: asus-india-black-friday
   name: ASUS India Black Friday
   vendor: ASUS
@@ -99,8 +99,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: back-market-black-friday
   name: Back Market Black Friday
   vendor: Back Market
@@ -159,8 +159,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: eufy-black-friday-sale
   name: eufy Black Friday sale
   vendor: eufy
@@ -199,8 +199,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: google-store-black-friday
   name: Google Store Black Friday
   vendor: Google
@@ -240,8 +240,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: hp-com-black-friday-coupons
   name: HP.com Black Friday coupons
   vendor: HP
@@ -260,8 +260,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: iphone-air-512gb-on-flipkart
   name: iPhone Air 512GB on Flipkart
   vendor: Flipkart
@@ -281,8 +281,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: lenovo-ideapad-and-yoga-black-friday
   name: Lenovo IdeaPad and Yoga Black Friday
   vendor: Lenovo
@@ -301,8 +301,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: lenovo-india-black-friday
   name: Lenovo India Black Friday
   vendor: Lenovo
@@ -343,8 +343,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: macbook-air-13-inch-at-best-buy
   name: MacBook Air 13-inch at Best Buy
   vendor: Best Buy
@@ -365,8 +365,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: microsoft-store-black-friday
   name: Microsoft Store Black Friday
   vendor: Microsoft
@@ -384,8 +384,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: motorola-black-friday-deals
   name: Motorola Black Friday deals
   vendor: Motorola
@@ -424,8 +424,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: realme-india-black-friday
   name: realme India Black Friday
   vendor: realme
@@ -464,8 +464,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: redmi-note-15-5g-at-croma
   name: Redmi Note 15 5G at Croma
   vendor: Croma
@@ -485,8 +485,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: reliance-digital-black-friday-kotak-offer
   name: Reliance Digital Black Friday Kotak offer
   vendor: Reliance Digital
@@ -506,8 +506,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: ring-black-friday-offers
   name: Ring Black Friday offers
   vendor: Ring
@@ -544,8 +544,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: samsung-india-black-friday
   name: Samsung India Black Friday
   vendor: Samsung India
@@ -601,8 +601,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: tcl-65-inch-4k-fire-tv-at-best-buy
   name: TCL 65-inch 4K Fire TV at Best Buy
   vendor: Best Buy
@@ -623,8 +623,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: vijay-sales-black-friday-bank-offers
   name: Vijay Sales Black Friday bank offers
   vendor: Vijay Sales
@@ -643,8 +643,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: walmart-black-friday-deals
   name: Walmart Black Friday deals
   vendor: Walmart
@@ -662,8 +662,8 @@
   affiliate: false
   disclosure:
     affiliated: false
-  status: active
 
+  status: expired
 - id: xiaomi-india-black-friday
   name: Xiaomi India Black Friday
   vendor: Xiaomi
